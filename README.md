@@ -1,3 +1,4 @@
 # Portfolio de Denis Dewulf
 
-Portfolio public : communication numérique, WebbIA, FormIA, DEVIA et application TV, mobile et web.
+Portfolio public : applications créées avec l’IA, réseaux sociaux, services et parcours.
+En ligne sur https://mansstyle59.github.io/
