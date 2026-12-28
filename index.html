@@ -329,7 +329,7 @@ dialog::backdrop{background:var(--ink)}
 <button type="button" id="vN" aria-label="Application suivante"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></header>
 <div class="in" id="vI" tabindex="0"></div><div class="tabs" id="vS"></div></dialog>
 <dialog id="card" aria-labelledby="cN"><div class="p"><img src="assets/v3/denis-carre.jpg" alt="" loading="lazy"></div><div class="b"><h2 id="cN">Denis Dewulf</h2><p>Consultant IA &amp; applications web</p>
-<dl><div><dt>Âge</dt><dd id="age"></dd></div><div><dt>Ville</dt><dd>Ginestas (11), Aude</dd></div><div><dt>Téléphone</dt><dd><a href="tel:+33783127652">07 83 12 76 52</a></dd></div><div><dt>E-mail</dt><dd>Dewulf.Denis@gmail.com</dd></div></dl>
+<dl><div><dt>Âge</dt><dd>35 ans</dd></div><div><dt>Ville</dt><dd>Ginestas (11), Aude</dd></div><div><dt>Téléphone</dt><dd><a href="tel:+33783127652">07 83 12 76 52</a></dd></div><div><dt>E-mail</dt><dd>Dewulf.Denis@gmail.com</dd></div></dl>
 <button class="btn" type="button" id="cX">Fermer</button></div></dialog>
 
 <script>
@@ -377,7 +377,7 @@ let x=0,y=0;$('vI').addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e
 $('vI').addEventListener('touchend',e=>{const t=e.changedTouches[0],dx=t.clientX-x,dy=t.clientY-y;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))go(dx<0?1:-1)},{passive:true});
 $('more').onclick=e=>{const b=e.target.closest('[data-a]');if(b)open(b.dataset.a)};
 /* Fiche */
-const n=new Date();$('age').textContent=n.getFullYear()-1991-(n<new Date(n.getFullYear(),3,1)?1:0)+' ans';
+
 $('idOpen').onclick=()=>$('card').showModal();$('cX').onclick=()=>$('card').close();$('card').onclick=e=>{if(e.target===$('card'))$('card').close()};
 /* Copier l'adresse */
 $('copy').onclick=async e=>{let ok=true;try{await navigator.clipboard.writeText('Dewulf.Denis@gmail.com')}catch{ok=false}e.target.textContent=ok?'Adresse copiée':'Appuyez longtemps sur l’adresse';setTimeout(()=>e.target.textContent="Copier l'adresse",2500)};
